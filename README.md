@@ -1,0 +1,1 @@
+# parthi-email-assets
